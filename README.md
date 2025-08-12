@@ -14,6 +14,12 @@ Click a button, and get a random meme with its author — perfect for quick laug
 
 ---
 
+## 🚀 Live Demo
+**[▶ Try the Meme Generator Live!](https://harini-honey7.github.io/MEME-Generator/)
+
+
+
+-----
 
 
 
