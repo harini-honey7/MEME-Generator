@@ -14,10 +14,8 @@ Click a button, and get a random meme with its author — perfect for quick laug
 
 ---
 
-## 🚀 Live Demo
-🔗 [View Demo](//http://127.0.0.1:5500/index.html)
 
----
+
 
 ## 🛠️ Tech Stack
 - **HTML5** – Structure of the app
